@@ -1,0 +1,9 @@
+version: "3.9"
+
+services:
+  userbot:
+    build: .
+    container_name: telethon_userbot
+    volumes:
+      - ./data:/app/data
+    command: python main.py

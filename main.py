@@ -9,4 +9,5 @@ async def main():
     await client.run_until_disconnected()
 
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())

@@ -10,4 +10,4 @@ class Config:
     API_HASH = getenv("API_HASH")
     SESSION_STRING = getenv("SESSION_STRING")
 
-    DB_NAME = "recipients.db"
+    DB_NAME = "data/recipients.db"
